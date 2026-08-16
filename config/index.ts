@@ -1,0 +1,42 @@
+import type { Metadata } from "next";
+
+export const siteConfig: Metadata = {
+  title: "Sharan Kumar C | Portfolio",
+  description:
+    "Portfolio of Sharan Kumar C — Editor, Web Developer, Python Developer, and Hardware/Software Developer.",
+  keywords: [
+    "reactjs",
+    "nextjs",
+    "vercel",
+    "react",
+    "space-portfolio",
+    "portfolio",
+    "react-icons",
+    "cn",
+    "clsx",
+    "3d-portfolio",
+    "3d-website",
+    "sonner",
+    "framer-motion",
+    "motion",
+    "animation",
+    "heroicons",
+    "next-themes",
+    "postcss",
+    "prettier",
+    "react-dom",
+    "tailwindcss",
+    "tailwindcss-animate",
+    "ui/ux",
+    "js",
+    "javascript",
+    "typescript",
+    "eslint",
+    "html",
+    "css",
+  ] as Array<string>,
+  authors: {
+    name: "Sharan Kumar C",
+    url: "https://site-eternity.vercel.app",
+  },
+} as const;
